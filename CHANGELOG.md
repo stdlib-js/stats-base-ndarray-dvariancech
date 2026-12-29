@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-22)
+## Unreleased (2026-12-29)
 
 <section class="features">
 
@@ -23,6 +23,7 @@
 
 <details>
 
+-   [`2774193`](https://github.com/stdlib-js/stdlib/commit/2774193779f0a8e532e0bb583935e4e39db8d733) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dvariancech` [(#17873)](https://github.com/stdlib-js/stdlib/pull/17873) _(by Kartik)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`52b2348`](https://github.com/stdlib-js/stdlib/commit/52b23480b8a2d09414e3a6514270712c05b77e36) - **feat:** add C implementation for `stats/base/ndarray/dvariancech` [(#14772)](https://github.com/stdlib-js/stdlib/pull/14772) _(by Ujjwal Verma)_
 -   [`d54b9d2`](https://github.com/stdlib-js/stdlib/commit/d54b9d269d4bd6155e6087c4b62a468ddae67c8f) - **docs:** update Markdown equation elements _(by stdlib-bot)_
@@ -40,9 +41,10 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Kartik
 -   Philipp Burckhardt
 -   Pratik
 -   Ujjwal Verma
